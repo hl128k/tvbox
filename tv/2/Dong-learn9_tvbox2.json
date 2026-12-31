@@ -8,7 +8,7 @@
             "url": "https://cf.ghproxy.cc/https://raw.githubusercontent.com/Dong-learn9/AutoTV/master/output/result.txt",
             "playerType": 1,
             "epg": "https://e.erw.cc/e.xml",
-            "logo": "https://gitlab.com/fanmingming/live/-@main/tv/{name}.png"
+            "logo": "https://gitlab.com/fanmingming/live/-/raw/main/tv/{name}.png"
         },
         {
             "name": "YM",
@@ -102,7 +102,7 @@
             "key": "drpy_js_毒蛇",
             "name": "毒蛇┃JS",
             "type": 3,
-            "api": "https://git.acwing.com/iduoduo/orange/-@main/drpy_libs/drpy2.min.js",
+            "api": "https://git.acwing.com/iduoduo/orange/-/raw/main/drpy_libs/drpy2.min.js",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -112,12 +112,12 @@
             "key": "hipy_js_多多追剧[优]",
             "name": "多多┃JS",
             "type": 3,
-            "api": "https://git.acwing.com/iduoduo/orange/-@main/drpy_libs/drpy2.min.js",
+            "api": "https://git.acwing.com/iduoduo/orange/-/raw/main/drpy_libs/drpy2.min.js",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
             "order_num": 0,
-            "ext": "https://git.acwing.com/iduoduo/orange/-@main/drpy_js/%E5%A4%9A%E5%A4%9A%E8%BF%BD%E5%89%A7[%E4%BC%98].js"
+            "ext": "https://git.acwing.com/iduoduo/orange/-/raw/main/drpy_js/%E5%A4%9A%E5%A4%9A%E8%BF%BD%E5%89%A7[%E4%BC%98].js"
         },
         {
             "key": "csp_酒吧影视",
@@ -494,12 +494,12 @@
             "key": "hipy_js_央视大全",
             "name": "央视┃大全",
             "type": 3,
-            "api": "https://git.acwing.com/iduoduo/orange/-@main/drpy_libs/drpy2.min.js",
+            "api": "https://git.acwing.com/iduoduo/orange/-/raw/main/drpy_libs/drpy2.min.js",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
             "order_num": 0,
-            "ext": "https://git.acwing.com/iduoduo/orange/-@main/drpy_js/%E5%A4%A7%E5%85%A8%E5%A4%AE%E8%A7%86[%E5%A4%AE].js"
+            "ext": "https://git.acwing.com/iduoduo/orange/-/raw/main/drpy_js/%E5%A4%A7%E5%85%A8%E5%A4%AE%E8%A7%86[%E5%A4%AE].js"
         },
         {
             "key": "csp_XYQHiker_兔小贝",
@@ -524,7 +524,7 @@
             "searchable": 0,
             "quickSearch": 0,
             "changeable": 0,
-            "ext": "https://agit.ai/fantaiying/fty@branch/master/ext/少儿教育.json"
+            "ext": "https://agit.ai/fantaiying/fty/raw/branch/master/ext/少儿教育.json"
         },
         {
             "key": "小学课堂",
@@ -538,7 +538,7 @@
             "searchable": 0,
             "quickSearch": 0,
             "changeable": 0,
-            "ext": "https://agit.ai/fantaiying/fty@branch/master/ext/小学课堂.json"
+            "ext": "https://agit.ai/fantaiying/fty/raw/branch/master/ext/小学课堂.json"
         },
         {
             "key": "初中课堂",
@@ -552,7 +552,7 @@
             "searchable": 0,
             "quickSearch": 0,
             "changeable": 0,
-            "ext": "https://agit.ai/fantaiying/fty@branch/master/ext/初中课堂.json"
+            "ext": "https://agit.ai/fantaiying/fty/raw/branch/master/ext/初中课堂.json"
         },
         {
             "key": "高中教育",
@@ -566,7 +566,7 @@
             "searchable": 0,
             "quickSearch": 0,
             "changeable": 0,
-            "ext": "https://agit.ai/fantaiying/fty@branch/master/ext/高中课堂.json"
+            "ext": "https://agit.ai/fantaiying/fty/raw/branch/master/ext/高中课堂.json"
         },
         {
             "key": "csp_XBPQ_动漫",

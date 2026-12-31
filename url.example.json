@@ -1,25 +1,162 @@
 [
-    {"url":"https://github.com/heroaku/TVboxo/raw/main/Text/ptest.json","name":"heroaku_ptest","baes":"https://github.com/heroaku/TVboxo/","path":"https://github.com/heroaku/TVboxo/raw/main/Text/" },
-    {"url":"https://github.com/heroaku/TVboxo/raw/main/Text/pyn.json","name":"heroaku_pyn","baes":"https://github.com/heroaku/TVboxo/","path":"https://github.com/heroaku/TVboxo/raw/main/Text/" },
-    {"url":"https://github.com/heroaku/TVboxo/raw/main/Text/ayn.json","name":"heroaku_ayn","baes":"https://github.com/heroaku/TVboxo/","path":"https://github.com/heroaku/TVboxo/raw/main/Text/" },
-    {"url":"https://github.com/heroaku/TVboxo/raw/main/Text/dtes.json","name":"heroaku_dtes","baes":"https://github.com/heroaku/TVboxo/","path":"https://github.com/heroaku/TVboxo/raw/main/Text/"},
-    {"url":"https://github.com/gaotianliuyun/gao/raw/master/0821.json","name":"gaotianliuyun_0821","baes":"https://github.com/gaotianliuyun/gao/","path":"https://github.com/gaotianliuyun/gao/raw/master/"},
-    {"url":"https://github.com/gaotianliuyun/gao/raw/master/0826.json","name":"gaotianliuyun_0826","baes":"https://github.com/gaotianliuyun/gao/","path":"https://github.com/gaotianliuyun/gao/raw/master/"},
-    {"url":"https://github.com/gaotianliuyun/gao/raw/master/0827.json","name":"gaotianliuyun_0827","baes":"https://github.com/gaotianliuyun/gao/","path":"https://github.com/gaotianliuyun/gao/raw/master/"},
-    {"url":"https://github.com/gaotianliuyun/gao/raw/master/0825.json","name":"gaotianliuyun_0825","baes":"https://github.com/gaotianliuyun/gao/","path":"https://github.com/gaotianliuyun/gao/raw/master/"},
-    {"url":"https://github.com/gaotianliuyun/gao/raw/master/0707.json","name":"gaotianliuyun_0707","baes":"https://github.com/gaotianliuyun/gao/","path":"https://github.com/gaotianliuyun/gao/raw/master/"},
-    {"url":"https://github.com/gaotianliuyun/gao/raw/master/0821.json","name":"0821","baes":"https://github.com/gaotianliuyun/gao/","path":"https://github.com/gaotianliuyun/gao/raw/master/"},
-    {"url":"https://github.com/gaotianliuyun/gao/raw/master/0825.json","name":"0825","baes":"https://github.com/gaotianliuyun/gao/","path":"https://github.com/gaotianliuyun/gao/raw/master/"},
-    {"url":"https://github.com/gaotianliuyun/gao/raw/master/0826.json","name":"0826","baes":"https://github.com/gaotianliuyun/gao/","path":"https://github.com/gaotianliuyun/gao/raw/master/"},
-    {"url":"https://github.com/gaotianliuyun/gao/raw/master/0827.json","name":"0827","baes":"https://github.com/gaotianliuyun/gao/","path":"https://github.com/gaotianliuyun/gao/raw/master/"},
-    {"url":"https://github.com/gaotianliuyun/gao/raw/master/js.json","name":"js","baes":"https://github.com/gaotianliuyun/gao/","path":"https://github.com/gaotianliuyun/gao/raw/master/"},
-    {"url":"https://github.com/gaotianliuyun/gao/raw/master/XYQ.json","name":"XYQ","baes":"https://github.com/gaotianliuyun/gao/","path":"https://github.com/gaotianliuyun/gao/raw/master/"},
-    {"url":"https://github.com/xianyuyimu/TVBOX-/raw/main/TVBox/%E4%B8%80%E6%9C%A8%E8%87%AA%E7%94%A8.json","name":"xianyuyimu_一木自用","baes":"https://github.com/xianyuyimu/TVBOX-/","path":"https://github.com/xianyuyimu/TVBOX-/raw/main/TVBox/"},
-    {"url":"https://github.com/2hacc/TVBox/raw/main/oktv.json","name":"2hacc_oktv","baes":"https://github.com/2hacc/TVBox/","path":"https://github.com/2hacc/TVBox/raw/main/"},
-    {"url":"https://github.com/franksun1211/TVBOX/raw/main/0706.json","name":"franksun1211_0706","baes":"https://github.com/franksun1211/TVBOX/","path":"https://github.com/franksun1211/TVBOX/raw/main/"},
-    {"url":"https://github.com/yw88075/tvbox/raw/main/dr/js.json","name":"yw88075_js","baes":"https://github.com/yw88075/tvbox/","path":"https://github.com/yw88075/tvbox/raw/main/dr/"},
-    {"url":"https://github.com/Dong-learn9/TVBox-zyjk/raw/main/tvbox2.json","name":"Dong-learn9_tvbox2","baes":"https://github.com/Dong-learn9/TVBox-zyjk/","path":"https://github.com/Dong-learn9/TVBox-zyjk/raw/main/"},
-    {"url":"https://github.com/liu673cn/box/raw/main/m.json","name":"liu673cn_m","baes":"https://github.com/liu673cn/box/","path":"https://github.com/liu673cn/box/raw/main/"},
-    {"url":"https://github.com/anaer/Meow/raw/main/meow.json","name":"anaer_meow","baes":"https://github.com/anaer/Meow/","path":"https://github.com/anaer/Meow/raw/main/"},
-    {"url":"https://github.com/hackyjso/box/raw/main/jzy.txt","name":"hackyjso_jzy","baes":"https://github.com/hackyjso/box/","path":"https://github.com/hackyjso/box/" }
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/0821.json",
+        "name": "gaotianliuyun_0821",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/0826.json",
+        "name": "gaotianliuyun_0826",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/0827.json",
+        "name": "gaotianliuyun_0827",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/0825.json",
+        "name": "gaotianliuyun_0825",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/0707.json",
+        "name": "gaotianliuyun_0707",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/js.json",
+        "name": "gaotianliuyun_js",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/XYQ.json",
+        "name": "gaotianliuyun_XYQ",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/0821.json",
+        "name": "0821",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/0825.json",
+        "name": "0825",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/0826.json",
+        "name": "0826",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/0827.json",
+        "name": "0827",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/js.json",
+        "name": "js",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/gaotianliuyun/gao/raw/master/XYQ.json",
+        "name": "XYQ",
+        "path": "https://github.com/gaotianliuyun/gao/raw/master/"
+    },
+    {
+        "url": "https://github.com/xianyuyimu/TVBOX-/raw/main/TVBox/%E4%B8%80%E6%9C%A8%E8%87%AA%E7%94%A8.json",
+        "name": "xianyuyimu_yimu",
+        "path": "https://github.com/xianyuyimu/TVBOX-/raw/main/TVBox/"
+    },
+    {
+        "url": "https://github.com/xianyuyimu/TVBOX-/raw/main/TVBox/%E4%B8%80%E6%9C%A8%E8%87%AA%E7%94%A8.json",
+        "name": "xianyuyimu_一木自用",
+        "path": "https://github.com/xianyuyimu/TVBOX-/raw/main/TVBox/"
+    },
+    {
+        "url": "https://github.com/2hacc/TVBox/raw/main/oktv.json",
+        "name": "2hacc_oktv",
+        "path": "https://github.com/2hacc/TVBox/raw/main/"
+    },
+    {
+        "url": "https://github.com/yw88075/tvbox/raw/main/dr/js.json",
+        "name": "yw88075_js",
+        "path": "https://github.com/yw88075/tvbox/raw/main/dr/"
+    },
+    {
+        "url": "https://github.com/Dong-learn9/TVBox-zyjk/raw/main/tvbox2.json",
+        "name": "Dong-learn9_tvbox2",
+        "path": "https://github.com/Dong-learn9/TVBox-zyjk/raw/main/"
+    },
+    {
+        "url": "https://github.com/liu673cn/box/raw/main/m.json",
+        "name": "liu673cn_m",
+        "path": "https://github.com/liu673cn/box/raw/main/"
+    },
+    {
+        "url": "https://github.com/anaer/Meow/raw/main/meow.json",
+        "name": "anaer_meow",
+        "path": "https://github.com/anaer/Meow/raw/main/"
+    },
+    {
+        "url": "https://github.com/hackyjso/box/raw/main/jzy.txt",
+        "name": "hackyjso_jzy",
+        "path": "https://github.com/hackyjso/box/raw/main/"
+    },
+    {
+        "url": "https://github.com/qist/tvbox/raw/master/jsm.json",
+        "name": "qist_jsm",
+        "path": "https://github.com/qist/tvbox/raw/master/"
+    },
+    {
+        "url": "https://github.com/qist/tvbox/raw/master/fty.json",
+        "name": "qist_fty",
+        "path": "https://github.com/qist/tvbox/raw/master/"
+    },
+    {
+        "url": "https://github.com/xyq254245/xyqonlinerule/raw/main/XYQTVBox.json",
+        "name": "xyq254245_XYQTVBox",
+        "path": "https://github.com/xyq254245/xyqonlinerule/raw/main/"
+    },
+    {
+        "url": "https://github.com/mrgaoshuiquan/tvbox-config/raw/main/tvbox.json",
+        "name": "mrgaoshuiquan_tvbox",
+        "path": "https://github.com/mrgaoshuiquan/tvbox-config/raw/main/"
+    },
+    {
+        "url": "https://github.com/mrgaoshuiquan/tvbox-config/raw/main/jhkx-full.json",
+        "name": "mrgaoshuiquan_jhkx",
+        "path": "https://github.com/mrgaoshuiquan/tvbox-config/raw/main/"
+    },
+    {
+        "url": "https://github.com/franksun1211/TVBOX/raw/main/z-2K26-1.json",
+        "name": "franksun1211_z2K26",
+        "path": "https://github.com/franksun1211/TVBOX/raw/main/"
+    },
+    {
+        "url": "https://github.com/franksun1211/TVBOX/raw/main/AW2027.json",
+        "name": "franksun1211_AW2027",
+        "path": "https://github.com/franksun1211/TVBOX/raw/main/"
+    },
+    {
+        "url": "https://github.com/franksun1211/TVBOX/raw/main/CKS2026.json",
+        "name": "franksun1211_CKS2026",
+        "path": "https://github.com/franksun1211/TVBOX/raw/main/"
+    },
+    {
+        "url": "https://github.com/jinenge/tvbox/raw/main/tvbox.json",
+        "name": "jinenge_tvbox",
+        "path": "https://github.com/jinenge/tvbox/raw/main/"
+    },
+    {
+        "url": "https://github.com/25175/tvyuan/raw/master/tvbox.json",
+        "name": "25175_tvbox",
+        "path": "https://github.com/25175/tvyuan/raw/master/"
+    },
+    {
+        "url": "https://github.com/25175/tvyuan/raw/master/tvbox_full.json",
+        "name": "25175_tvbox_full",
+        "path": "https://github.com/25175/tvyuan/raw/master/"
+    }
 ]
