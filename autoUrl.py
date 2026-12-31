@@ -29,12 +29,19 @@ def main():
     with open('./url.example.json', 'r', encoding='utf-8') as f:
         urlJson = json.load(f)
     nameList = []
-    reList = ["https://ghproxy.net/https://raw.githubusercontent.com", "https://raw.kkgithub.com",
-              "https://gcore.jsdelivr.net/gh", "https://mirror.ghproxy.com/https://raw.githubusercontent.com",
-              "https://github.moeyy.xyz/https://raw.githubusercontent.com", "https://fastly.jsdelivr.net/gh"]
-    reRawList = [False, False,
-                 True, False,
-                 False, True]
+    reList = [
+        "https://ghproxy.net/https://raw.githubusercontent.com",   # 0: 老牌反代（保留）
+        "https://raw.gitmirror.com",                               # 1: 替换原 raw.kkgithub.com（直连 raw 格式）
+        "https://gcore.jsdelivr.net/gh",                           # 2: jsDelivr Gcore（保留，也可换 testingcf）
+        "https://ghfast.top/https://raw.githubusercontent.com",    # 3: 替换已停服的 mirror.ghproxy.com
+        "https://gh-proxy.com/https://raw.githubusercontent.com",  # 4: 替换易限流的 github.moeyy.xyz
+        "https://fastly.jsdelivr.net/gh",                          # 5: jsDelivr Fastly（保留）
+    ]
+    reRawList = [
+        False, False,
+        True, False,
+        False, True,
+    ]
     for item in urlJson:
         urlData = get_json(item["url"])
         for reI in range(len(reList)):
