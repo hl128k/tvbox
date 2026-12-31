@@ -3,9 +3,11 @@ import datetime
 import json
 import os
 import re
+import time
 import requests
 import urllib3
 from Crypto.Cipher import AES
+import merge_cleaner
 
 LEGAL_SHIELD = """
 // 技术处理声明 (绑定至输出文件)
@@ -41,7 +43,7 @@ RAW_URL_GHUSER_RE = re.compile(
 
 
 def rewrite_urls(req_text, url_name, url_path, mirror, is_jsdelivr):
-    if url_name != "gaotianliuyun_0707":
+    if url_name != "gaotianliuyun_0707" and url_path:
         req_text = req_text.replace("'./", "'" + url_path) \
             .replace('"./', '"' + url_path)
     if is_jsdelivr:
@@ -86,6 +88,8 @@ def main():
         os.makedirs(f"./tv/{reI}", exist_ok=True)
 
     url_cache = {}
+    raw_sources = []
+    seen_merge_urls = set()
     ok_count = 0
     cache_hits = 0
     fail_count = 0
@@ -121,14 +125,52 @@ def main():
             out_path = f"./tv/{reI}/{urlName}.json"
             with open(out_path, "w", encoding="utf-8") as fp:
                 fp.write(reqText)
+        if url not in seen_merge_urls:
+            seen_merge_urls.add(url)
+            expanded_text = urlData
+            if urlName != "gaotianliuyun_0707" and urlPath:
+                expanded_text = expanded_text.replace("'./", "'" + urlPath) \
+                    .replace('"./', '"' + urlPath)
+            raw_sources.append({
+                "name": urlName,
+                "url": url,
+                "path": urlPath,
+                "text": expanded_text,
+            })
         ok_count += 1
 
     print(f"处理完成: 成功 {ok_count} 条（其中缓存命中 {cache_hits} 条），失败跳过 {fail_count} 条。")
 
-    # collection.json 仅收录包含 '_' 且目标文件实际存在且非重复 URL 的条目
+    # 清洗聚合生成 ./tv/{0..5}/merged.json
+    merge_stats = None
+    try:
+        merged_dict, merge_stats = merge_cleaner.build_merged_config(
+            raw_sources,
+            rules_path="./clean_rules.json",
+            github_fallback_mirrors=FETCH_FALLBACK_MIRRORS,
+            direct_github_failed=(_direct_github_failures >= 2),
+        )
+        if merged_dict and merged_dict.get("sites"):
+            merged_raw_text = json.dumps(merged_dict, ensure_ascii=False, indent=2)
+            for reI in range(len(reList)):
+                merged_out = rewrite_urls(merged_raw_text, "merged", "", reList[reI], reRawList[reI])
+                with open(f"./tv/{reI}/merged.json", "w", encoding="utf-8") as fp:
+                    fp.write(merged_out)
+            print(f"[CLEAN] 已输出 ./tv/0/merged.json ~ ./tv/{len(reList) - 1}/merged.json")
+        else:
+            print("[CLEAN-WARN] 未产生有效聚合站点，跳过写入 merged.json")
+    except Exception as e:
+        print(f"[CLEAN-WARN] 清洗聚合阶段异常，保留单仓输出 -> {type(e).__name__}: {e}")
+
+    # collection.json 仅收录包含 '_' 且目标文件实际存在且非重复 URL 的条目，并将 merged.json 置顶
     # 若本次上游临时失败但本地存在历史文件，则保留该历史条目，避免订阅突然消失
     for reI in range(len(reList)):
         collectionJson = {"urls": []}
+        if os.path.isfile(f"./tv/{reI}/merged.json"):
+            collectionJson["urls"].append({
+                "url": "./merged.json",
+                "name": "清洗聚合"
+            })
         seen_urls = set()
         for item in urlJson:
             urlName = item["name"]
@@ -188,6 +230,12 @@ def main():
 
 """)
         fp.write("本次自动测试时间为：" + now.strftime("%Y-%m-%d %H:%M:%S") + "\n\n")
+        if merge_stats:
+            fp.write(
+                f"本次清洗聚合统计：合并 {merge_stats['sources_parsed']} 个源，"
+                f"原始站点 {merge_stats['raw_sites']} 个 -> 清洗后有效站点 {merge_stats['final_sites']} 个，"
+                f"验活 Jar {merge_stats['alive_jars']} 个（见各目录 merged.json）。\n\n"
+            )
         fp.write("测试示例为url.example.json\n\n")
         fp.write("感谢各位大佬的无私奉献.\n\n")
 

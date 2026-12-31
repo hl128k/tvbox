@@ -30,7 +30,7 @@ jobs:
 
       - name: 安装模块
         run: |
-          pip install requests urllib3 pycryptodome
+          pip install requests urllib3 pycryptodome json5
 
       - name: 生成json文件
         run: |

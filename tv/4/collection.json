@@ -1,6 +1,10 @@
 {
     "urls": [
         {
+            "url": "./merged.json",
+            "name": "清洗聚合"
+        },
+        {
             "url": "./gaotianliuyun_0821.json",
             "name": "gaotianliuyun_0821"
         },
