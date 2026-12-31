@@ -756,6 +756,15 @@
       "jar": "https://gcore.jsdelivr.net/gh/xyq254245/xyqonlinerule@main/custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6"
     },
     {
+      "key": "🦚360┃采集",
+      "name": "[53KB/s|14838ms|慢] 🦚360┃采集",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod?",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "360资源",
       "name": "[20KB/s|2382ms|慢] 360资源",
       "type": 1,
@@ -1413,18 +1422,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "jar": "https://gcore.jsdelivr.net/gh/ls125781003/tbapi1@main/WEX/spider.jar"
-    },
-    {
-      "key": "SportAiGuaZi",
-      "name": "🥇🏆⚽瓜子┃体育🌐",
-      "type": 3,
-      "api": "csp_SportAiGuaZiGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      },
       "jar": "https://gcore.jsdelivr.net/gh/ls125781003/tbapi1@main/WEX/spider.jar"
     }
   ],
